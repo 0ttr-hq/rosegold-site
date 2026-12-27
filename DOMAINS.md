@@ -4,7 +4,7 @@ Ranked by brand fit, memorability, SEO value, and cost.
 
 ## Top 5 Ranked
 
-### 1. rosegold.dev — Recommended
+### 1. rosegold.dev -- Recommended
 
 - **Price:** ~$9/yr first year, ~$13/yr renewal (Porkbun)
 - **Brand fit:** Matches the developer-tool positioning. `.dev` is HSTS-enforced (HTTPS only), which signals trust.
@@ -20,6 +20,7 @@ Ranked by brand fit, memorability, SEO value, and cost.
 - **SEO:** `.gg` is well-recognized in gaming circles but carries no inherent search boost.
 - **Memorability:** Excellent. Short, punchy, gamers expect it.
 - **Risk:** 4x the annual cost of `.dev`. The ccTLD (Guernsey) has no content restrictions.
+- **Availability:** Needs checkout confirmation; no WHOIS record found for an active registration.
 
 ### 3. rosegoldmc.com
 
@@ -28,6 +29,7 @@ Ranked by brand fit, memorability, SEO value, and cost.
 - **SEO:** `.com` has the strongest baseline trust signal. "mc" in the domain helps Minecraft queries.
 - **Memorability:** Longer, but unambiguous. Easy to spell.
 - **Risk:** Slightly generic; could be confused with the unrelated "RoseGoldClient" cheat client.
+- **Availability:** Needs checkout confirmation; no WHOIS record found for an active registration.
 
 ### 4. rosegold.bot
 
@@ -36,6 +38,7 @@ Ranked by brand fit, memorability, SEO value, and cost.
 - **SEO:** `.bot` is niche; not widely recognized outside the automation space.
 - **Memorability:** Good for the target audience (bot developers), less intuitive for general gamers.
 - **Risk:** Same cost tier as `.gg` without the gaming community recognition.
+- **Availability:** Needs checkout confirmation; no WHOIS record found for an active registration.
 
 ### 5. rosegold-mc.com
 
@@ -44,6 +47,7 @@ Ranked by brand fit, memorability, SEO value, and cost.
 - **SEO:** Hyphens in domains are mildly penalized in modern search ranking.
 - **Memorability:** Weakest of the five. People forget hyphens.
 - **Risk:** Low cost, but brand dilution from the hyphen.
+- **Availability:** Needs checkout confirmation; no WHOIS record found for an active registration.
 
 ## Summary
 
